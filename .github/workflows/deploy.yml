@@ -58,3 +58,16 @@ jobs:
         run: |
           echo "🤖 AI Pulse deployed!"
           echo "📊 URL: ${{ steps.deployment.outputs.page_url }}"
+
+  # GitHub switches off scheduled workflows after 60 days without repository
+  # activity. Re-enabling this one through the API is meant to prevent that.
+  keepalive:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Re-enable this workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/deploy.yml/enable"
