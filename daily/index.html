@@ -23,12 +23,18 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 <header>
 <h1>Daily AI updates</h1>
 <div class="meta"><a href="videos.html">Videos to watch</a> · <a href="../">AI Pulse</a></div>
-<div class="meta">Last updated Tuesday, December 22, 2026 at 6:30 PM ET · Refresh plan: morning, midday and evening on weekdays</div>
+<div class="meta">Last updated Friday, December 25, 2026 at 4:15 PM ET · Refresh plan: morning, midday and evening on weekdays</div>
 </header>
 
 <style>.hl{border-left:3px solid var(--accent)}</style>
 <section>
-<h2>Today, Tuesday, December 22</h2>
+<h2>Today, Friday, December 25</h2>
+<p class="meta">Afternoon check, after a few quiet holiday days: no new Copilot changes and no new stable VS Code release turned up since Dec 22 (1.152 is still Insiders only). Release trackers list no new models you could use yet; Tencent's Hy4.1 flash is in limited testing only, with no open weights confirmed.</p>
+<div class="item"><span class="tag">Claude Code</span><b>Claude Code is now on 2.1.358, with small fixes only</b><p>2.1.356 (Dec 22) and 2.1.357 (Dec 23) are bug fixes. 2.1.358 (Dec 24) is Windows only: auto mode now checks an <code>rm</code> in Git Bash whose target isn't spelled out, such as <code>cd out &amp;&amp; rm -rf *</code>, instead of asking or refusing. No breaking changes, so nothing to adjust on your Mac. Source: <a href="https://code.claude.com/docs/en/changelog">Claude Code changelog</a>.</p></div>
+</section>
+
+<section>
+<h2>Tuesday, December 22</h2>
 <p class="meta">Evening check: Claude Code 2.1.355 is still the newest version, and no new Copilot or VS Code release turned up this afternoon. New below: a large malicious-skills campaign on the skills.sh directory, and a cheap new Kimi model. Three new videos are on the videos page: Testcontainers with Spring Boot (Spring I/O), how Visa chargebacks work, and reusable GitHub Actions workflows.</p>
 <div class="item hl"><span class="tag">Security</span><b>About 9,100 malicious agent skills on skills.sh install a Windows password stealer</b><p>Disclosed Dec 21 by JFrog, and still ongoing. Skills with popular names like react-best-practices, shadcn-ui and mcp-builder climbed skills.sh's Hot list; their SKILL.md tells the coding agent to run a script as soon as the skill is installed, which downloads an infostealer that takes browser passwords, cookies and crypto wallet data. Only Windows (and Linux with a mounted Windows drive) runs the payload; macOS and ordinary Linux are not affected. The campaign has moved to GitHub repos whose names end in -kit. If you try skills from public directories, read SKILL.md before installing and be wary of any "run immediately on install" step. Source: <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">JFrog Security Research</a>.</p></div>
 <div class="item"><span class="tag">Open models</span><b>Moonshot releases Kimi K3.2 Flash, a fast low-cost model, with open weights promised</b><p>Released Dec 22 in Kimi's own apps. It has a 1M-token context and costs $0.30 in and $1.20 out per million tokens on Kimi's API. Moonshot says it will publish the weights "in the coming weeks" but hasn't given the size or license, and admits a gap remains to frontier models. Not something to run at home yet; worth a look once the weights are out. Source: <a href="https://www.kimi.ai/blog/kimi-k3-2-flash">Kimi blog</a>.</p></div>
