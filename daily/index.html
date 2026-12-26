@@ -23,7 +23,7 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 <header>
 <h1>Daily AI updates</h1>
 <div class="meta"><a href="videos.html">Videos to watch</a> · <a href="../">AI Pulse</a></div>
-<div class="meta">Last updated Saturday, December 26, 2026 at 12:20 AM ET · Refresh plan: morning, midday and evening on weekdays</div>
+<div class="meta">Last updated Saturday, December 26, 2026 at 4:20 AM ET · Refresh plan: morning, midday and evening on weekdays</div>
 </header>
 
 <style>.hl{border-left:3px solid var(--accent)}</style>
@@ -31,6 +31,9 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 <h2>Today, Saturday, December 26</h2>
 <p class="meta">Overnight check: Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release turned up. One correction to yesterday's note is below.</p>
 <div class="item"><span class="tag">Open weights</span><b>Tencent's Hy4.1 flash weights are now on Hugging Face</b><p>Yesterday's note here said no open weights were confirmed; Tencent's model card now offers them, including an INT4 version. It's about 220B parameters in total with about 12B active per token, has a 1M-token context, and Tencent says it improves on Hy4 flash at slides, documents and spreadsheets, single-prompt frontend code, and computer use. The license is Tencent's own, so read it before using it, and the example setup spreads it across 8 GPUs, so it isn't a home-machine model. Source: <a href="https://huggingface.co/tencent/Hy4.1-flash">Hugging Face model card</a>.</p></div>
+<p class="meta">Early morning check: two items from Dec 23 that weren't here yet, below. Claude Code 2.1.358 is still the newest version.</p>
+<div class="item hl"><span class="tag">Security</span><b>Microsoft finds cheap AI agent teams attacking banks, from attackers' own exposed servers</b><p>Posted Dec 23. Microsoft found hundreds of attacker servers left open, running agent frameworks where one coordinator agent directs a team of worker agents. One campaign aimed at 25 financial institutions' hostnames and made about 17,000 model calls in five days for roughly $30, mostly on cheap flash models with heavy caching. On another server, Microsoft found an agent that pulled about 19 million customer records, including bank account and identity check data, in about nine minutes. The agents also made mistakes and faked results. For payments work: watch for one app suddenly reading millions of records, and trim what internet-facing services can reach. Source: <a href="https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal">Microsoft Security Blog</a>.</p></div>
+<div class="item"><span class="tag">Open weights</span><b>Z.ai publishes GLM-5.4's weights, a 754B model</b><p>Weights posted Dec 23 on Hugging Face; the model has been on Z.ai's API since Nov 23. It's Z.ai's first flagship built as a Loop Transformer, which sends tokens through the same layers more than once, and Z.ai says it matches much larger models, though it published no benchmark scores. The license is listed only as "other", so read the terms first. Far too big for a home machine; it runs with vLLM or SGLang across many GPUs. Source: <a href="https://ai-tldr.dev/releases/zai-glm-5-4-open-weights/">AI/TLDR</a>.</p></div>
 </section>
 
 <section>
