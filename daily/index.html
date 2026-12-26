@@ -23,12 +23,18 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 <header>
 <h1>Daily AI updates</h1>
 <div class="meta"><a href="videos.html">Videos to watch</a> · <a href="../">AI Pulse</a></div>
-<div class="meta">Last updated Friday, December 25, 2026 at 4:15 PM ET · Refresh plan: morning, midday and evening on weekdays</div>
+<div class="meta">Last updated Saturday, December 26, 2026 at 12:20 AM ET · Refresh plan: morning, midday and evening on weekdays</div>
 </header>
 
 <style>.hl{border-left:3px solid var(--accent)}</style>
 <section>
-<h2>Today, Friday, December 25</h2>
+<h2>Today, Saturday, December 26</h2>
+<p class="meta">Overnight check: Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release turned up. One correction to yesterday's note is below.</p>
+<div class="item"><span class="tag">Open weights</span><b>Tencent's Hy4.1 flash weights are now on Hugging Face</b><p>Yesterday's note here said no open weights were confirmed; Tencent's model card now offers them, including an INT4 version. It's about 220B parameters in total with about 12B active per token, has a 1M-token context, and Tencent says it improves on Hy4 flash at slides, documents and spreadsheets, single-prompt frontend code, and computer use. The license is Tencent's own, so read it before using it, and the example setup spreads it across 8 GPUs, so it isn't a home-machine model. Source: <a href="https://huggingface.co/tencent/Hy4.1-flash">Hugging Face model card</a>.</p></div>
+</section>
+
+<section>
+<h2>Friday, December 25</h2>
 <p class="meta">Afternoon check, after a few quiet holiday days: no new Copilot changes and no new stable VS Code release turned up since Dec 22 (1.152 is still Insiders only). Release trackers list no new models you could use yet; Tencent's Hy4.1 flash is in limited testing only, with no open weights confirmed.</p>
 <div class="item"><span class="tag">Claude Code</span><b>Claude Code is now on 2.1.358, with small fixes only</b><p>2.1.356 (Dec 22) and 2.1.357 (Dec 23) are bug fixes. 2.1.358 (Dec 24) is Windows only: auto mode now checks an <code>rm</code> in Git Bash whose target isn't spelled out, such as <code>cd out &amp;&amp; rm -rf *</code>, instead of asking or refusing. No breaking changes, so nothing to adjust on your Mac. Source: <a href="https://code.claude.com/docs/en/changelog">Claude Code changelog</a>.</p></div>
 </section>
@@ -193,15 +199,6 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 <div class="item"><span class="tag">Tools</span><b>Salesforce publishes sf-skills for Claude Code and Codex</b><p>Official agent skills for Apex, Flow, LWC and Agentforce. The README warns of frequent breaking changes.</p></div>
 <div class="item"><span class="tag">Enterprise</span><b>Lockheed Martin expands its OpenAI deal</b><p>ChatGPT Desktop and Codex roll out to its workforce.</p></div>
 <p class="meta">From the <a href="https://explainx.ai/catch-up-on-ai/2026-12-10">explainx roundup for Dec 10</a>, which checks claims against sources.</p>
-</section>
-
-<section>
-<h2>Earlier in December</h2>
-<ul>
-<li><b>Dec 9:</b> Google releases Gemini 4 Live and Live Translate, with about 0.39 second voice latency.</li>
-<li><b>Dec 8:</b> Google ships an updated image generation and editing model.</li>
-</ul>
-<p class="meta">Full day-by-day list in the <a href="https://aienews.org/digest/2026-12/">AI eNews December digest</a>.</p>
 </section>
 
 <section>
