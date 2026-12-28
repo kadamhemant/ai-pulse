@@ -23,12 +23,18 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 <header>
 <h1>Daily AI updates</h1>
 <div class="meta"><a href="videos.html">Videos to watch</a> · <a href="../">AI Pulse</a></div>
-<div class="meta">Last updated Sunday, December 27, 2026 at 8:20 AM ET · Refresh plan: morning, midday and evening on weekdays</div>
+<div class="meta">Last updated Monday, December 28, 2026 at 2:15 AM ET · Refresh plan: morning, midday and evening on weekdays</div>
 </header>
 
 <style>.hl{border-left:3px solid var(--accent)}</style>
 <section>
-<h2>Today, Sunday, December 27</h2>
+<h2>Today, Monday, December 28</h2>
+<p class="meta">Overnight check: one Dec 26 GitHub item that wasn't here yet, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and no new VS Code release or new model you could use turned up over the weekend.</p>
+<div class="item"><span class="tag">DevOps</span><b>GitHub push protection now blocks Anthropic OAuth tokens by default</b><p>Posted Dec 26. Secret scanning adds detectors for Anthropic, Baseten, LogicMonitor and the Brazilian payments company Stone Pagamentos, and push protection now stops a push that contains an Anthropic OAuth token unless you bypass it. A Dec 24 Copilot for JetBrains update also adds scheduled automations, MCP elicitation and proxy exclusions for internal hosts. If a script or config in a repo holds a Claude sign-in token, a push may now be refused; keep tokens in secrets instead. Source: <a href="https://releases.sh/github/github-changelog.md">GitHub changelog via releases.sh</a>.</p></div>
+</section>
+
+<section>
+<h2>Sunday, December 27</h2>
 <p class="meta">Morning check: one Python package security item that wasn't here yet, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release or new model you could use turned up overnight.</p>
 <div class="item hl"><span class="tag">Security</span><b>A hijacked pymilvus release tried to steal cloud, Git and AI tool credentials</b><p>On Dec 22, someone used the project's own CI account to publish pymilvus 3.0.6, the Python client for the Milvus vector database, with code that ran on import and tried to read environment variables and local credentials for cloud services, Git and AI tools. It was on PyPI for under 40 minutes, and Milvus says it found no sign that any data was actually sent, because the code failed before sending. Only 3.0.6 (and the test build 3.1.0rc122) are affected; the fix is 3.0.7. If you use pymilvus or langchain-milvus in a side project, check the version with <code>pip show pymilvus</code> rather than importing it, rebuild, and rotate keys if you installed 3.0.6. It's another reason to pin dependencies with hashes in CI. Source: <a href="https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md">Milvus security advisory</a>.</p></div>
 </section>
