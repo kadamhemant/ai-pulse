@@ -23,12 +23,18 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 <header>
 <h1>Daily AI updates</h1>
 <div class="meta"><a href="videos.html">Videos to watch</a> · <a href="../">AI Pulse</a></div>
-<div class="meta">Last updated Tuesday, December 29, 2026 at 2:15 PM ET · Refresh plan: morning, midday and evening on weekdays</div>
+<div class="meta">Last updated Wednesday, December 30, 2026 at 5:15 AM ET · Refresh plan: morning, midday and evening on weekdays</div>
 </header>
 
 <style>.hl{border-left:3px solid var(--accent)}</style>
 <section>
-<h2>Today, Tuesday, December 29</h2>
+<h2>Today, Wednesday, December 30</h2>
+<p class="meta">Early morning check: one Dec 28 AWS item that wasn't here yet, below. Claude Code 2.1.358 (Dec 24) is still the newest version, VS Code 1.152 is still Insiders only, and no new Copilot change, AI security issue or new model you could use turned up overnight.</p>
+<div class="item"><span class="tag">Agents</span><b>AWS previews Bedrock Managed Agents for OpenAI, run with IAM roles instead of API keys</b><p>Posted Dec 28. Amazon Bedrock now hosts OpenAI's Codex-style agent loop as a managed service, in preview in some regions. Apps call it with short-lived IAM role credentials signed with SigV4, so no OpenAI key has to be handed out; IAM users and the root account are refused, and calls can be logged in CloudTrail. There's no extra charge during the preview beyond model use and the AWS resources the agents touch. Why it matters: if your company runs on AWS, this is the kind of setup security teams prefer for agents, since access is tied to roles and audit logs rather than shared keys. Source: <a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/">AWS Machine Learning Blog</a>.</p></div>
+</section>
+
+<section>
+<h2>Tuesday, December 29</h2>
 <p class="meta">2 PM check: one Dec 27 Google item that wasn't here yet, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and release trackers list no new models since Dec 26.</p>
 <div class="item"><span class="tag">Google</span><b>Gemini now refuses help breaking widely used encryption</b><p>Announced Dec 27 by Google DeepMind, rolling out with its newest Gemini models. Gemini will turn down requests to break common cryptographic schemes or weaken the math they rely on. Defensive work stays open: moving code to post-quantum cryptography, using crypto libraries, security reviews, and studying cryptography from textbooks. Google admits some normal requests may be refused by mistake while it tunes the rules. For payments code that touches encryption, expect the occasional false refusal if you try Gemini; Claude and Copilot aren't affected. Source: <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Google DeepMind</a>.</p></div>
 <p class="meta">9 AM check: three weekend items that weren't here yet, below. Claude Code 2.1.358 (Dec 24) is still the newest version.</p>
@@ -165,7 +171,6 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 
 <section>
 <h2>Tuesday, December 15</h2>
-<p class="meta">Evening check: Claude Code 2.1.347 (Dec 14) is still the newest version, and no new Copilot or VS Code release turned up. New below: how Netflix sandboxes coding agents like Claude Code, a wave of AI-assisted break-ins through a Microsoft flaw, and two small IBM models. Three new videos are on the videos page: the outbox pattern, Go concurrency and a home test of the new DeepSeek model.</p>
 <div class="item hl"><span class="tag">Agents</span><b>Netflix shares how it fences in coding agents on developer machines</b><p>Posted Dec 15. Netflix wraps agents like Claude Code in an operating-system sandbox (bubblewrap on Linux, seatbelt on macOS), sends all their network traffic through a proxy that enforces rules and adds the agent's identity, so the agent never holds real credentials, and logs everything centrally. They found per-team approval prompts annoyed people without adding safety, so the platform team owns the rules. Not open source, but a useful model if your payments team is setting rules for agents. Source: <a href="https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7">Netflix Tech Blog</a>.</p></div>
 <div class="item"><span class="tag">Security</span><b>Hackers used an AI toolset to break into more than 80 US government sites through a Microsoft flaw</b><p>Reported Dec 13 to 14. UK firm Infrawatch says Chinese-speaking attackers, likely using a toolset called Artex, planted web shells on servers of seven federal agencies, several courts and dozens of state and city bodies. Microsoft has already fixed the flaw, though reports don't name the product. A reminder that AI speeds up attacks on unpatched servers, so patch timing matters. Source: <a href="https://www.newsbytesapp.com/news/science/hackers-used-ai-to-breach-over-80-us-government-websites/story">NewsBytes</a>.</p></div>
 <div class="item"><span class="tag">Open weights</span><b>IBM shows its small Granite 4.1 models doing better by writing checkable code</b><p>Posted Dec 14. IBM's method has the model write a small Python program for each request and check it, which made the 3B model follow instructions about as well as the 8B one. Both sizes are small enough to run on a laptop. Source: <a href="https://huggingface.co/blog/ibm-research/programmatic-inference">Hugging Face blog</a>.</p></div>
