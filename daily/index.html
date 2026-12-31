@@ -23,12 +23,18 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 <header>
 <h1>Daily AI updates</h1>
 <div class="meta"><a href="videos.html">Videos to watch</a> · <a href="../">AI Pulse</a></div>
-<div class="meta">Last updated Wednesday, December 30, 2026 at 9:20 PM ET · Refresh plan: morning, midday and evening on weekdays</div>
+<div class="meta">Last updated Thursday, December 31, 2026 at 5:20 AM ET · Refresh plan: morning, midday and evening on weekdays</div>
 </header>
 
 <style>.hl{border-left:3px solid var(--accent)}</style>
 <section>
-<h2>Today, Wednesday, December 30</h2>
+<h2>Today, Thursday, December 31</h2>
+<p class="meta">Early morning check: one update to a model from yesterday's list, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release or AI security issue in your tools turned up overnight.</p>
+<div class="item"><span class="tag">Open models</span><b>MiniCPM-o 5.5's weights are now out, under Apache 2.0</b><p>Yesterday's note said the weights couldn't be confirmed; OpenBMB has now made them publicly downloadable (dated Dec 29), with code and weights under Apache 2.0, which allows commercial use. It runs in vLLM, SGLang and llama.cpp. The 4-bit GGUF file alone is about 21 GB, so it needs a Mac or PC with plenty of memory; the much smaller on-device figure is OpenBMB's own claim. Live two-way voice is still marked experimental in vLLM, and it scored 37% on a strict tool-calling test, so check any tool calls it makes. Why it matters: a free voice-and-video assistant you could try at home; still not a coding model. Source: <a href="https://runtimewire.com/article/openbmb-minicpm-o-5-5-open-weights-self-hosting">Runtime Wire</a>.</p></div>
+</section>
+
+<section>
+<h2>Wednesday, December 30</h2>
 <p class="meta">9 PM check: two Anthropic follow-ups from today, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and release trackers list no new models since Dec 24.</p>
 <div class="item"><span class="tag">Anthropic</span><b>The hidden Claude device check also ran in the iPhone and Android apps</b><p>Anthropic's help article on the fraud-prevention test removed from Claude Desktop now says the iOS and Android apps had code for a similar test. It's switched off there, no data is being collected, and what was collected is being deleted. No action is needed yet: coming app updates will remove the code, so install them from the App Store or Google Play when they arrive (automatic updates will do it for you). The article gives no dates for the mobile test. Source: <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Claude Help Center</a>.</p></div>
 <div class="item"><span class="tag">Security</span><b>Reuters: Anthropic blocked break-in attempts around the time of Google's Gemini code theft</b><p>Reported Dec 30, citing one unnamed source. Anthropic reportedly detected and blocked intrusion attempts similar to the one Google disclosed on Dec 29, and found no sign that source code, models, weights, or customer or employee data were touched. Anthropic hasn't commented publicly, no dates were given, and it isn't known whether the same attacker was behind both. Mistral also said its testing environments had a security incident, without details. Why it matters: nothing to do for Claude Code at work, but the big labs appear to be targeted at the same time, so watch for any official notice. Source: <a href="https://kfgo.com/2026/12/30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/">Reuters via KFGO</a>.</p></div>
