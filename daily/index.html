@@ -23,12 +23,14 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 <header>
 <h1>Daily AI updates</h1>
 <div class="meta"><a href="videos.html">Videos to watch</a> · <a href="../">AI Pulse</a></div>
-<div class="meta">Last updated Thursday, December 31, 2026 at 5:20 AM ET · Refresh plan: morning, midday and evening on weekdays</div>
+<div class="meta">Last updated Thursday, December 31, 2026 at 8:25 AM ET · Refresh plan: morning, midday and evening on weekdays</div>
 </header>
 
 <style>.hl{border-left:3px solid var(--accent)}</style>
 <section>
 <h2>Today, Thursday, December 31</h2>
+<p class="meta">8 AM check: one open-weights release from Dec 28 that wasn't here yet, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release or AI security issue in your tools turned up.</p>
+<div class="item"><span class="tag">Open weights</span><b>Sand AI publishes MAGI-2, a 482B model that makes video with matching sound</b><p>Weights and code posted Dec 28. It turns text, a first-frame image or reference clips into 540p or 720p video with stereo audio in one pass, using about 27B active parameters per token. The license allows non-commercial use only; any company use, even internal testing, needs a written license from Sand AI. It needs 8 GPUs with about 240 GB each, so it isn't something to run at home. Why it matters: little for your work; a sign that open video models are catching up, but not one you can use on a laptop or at a company without a deal. Source: <a href="https://huggingface.co/sand-ai/MAGI-2">Hugging Face model card</a>.</p></div>
 <p class="meta">Early morning check: one update to a model from yesterday's list, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release or AI security issue in your tools turned up overnight.</p>
 <div class="item"><span class="tag">Open models</span><b>MiniCPM-o 5.5's weights are now out, under Apache 2.0</b><p>Yesterday's note said the weights couldn't be confirmed; OpenBMB has now made them publicly downloadable (dated Dec 29), with code and weights under Apache 2.0, which allows commercial use. It runs in vLLM, SGLang and llama.cpp. The 4-bit GGUF file alone is about 21 GB, so it needs a Mac or PC with plenty of memory; the much smaller on-device figure is OpenBMB's own claim. Live two-way voice is still marked experimental in vLLM, and it scored 37% on a strict tool-calling test, so check any tool calls it makes. Why it matters: a free voice-and-video assistant you could try at home; still not a coding model. Source: <a href="https://runtimewire.com/article/openbmb-minicpm-o-5-5-open-weights-self-hosting">Runtime Wire</a>.</p></div>
 </section>
