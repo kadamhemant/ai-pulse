@@ -23,12 +23,18 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 <header>
 <h1>Daily AI updates</h1>
 <div class="meta"><a href="videos.html">Videos to watch</a> · <a href="../">AI Pulse</a></div>
-<div class="meta">Last updated Thursday, December 31, 2026 at 7:15 PM ET · Refresh plan: morning, midday and evening on weekdays</div>
+<div class="meta">Last updated Friday, January 1, 2027 at 12:15 AM ET · Refresh plan: morning, midday and evening on weekdays</div>
 </header>
 
 <style>.hl{border-left:3px solid var(--accent)}</style>
 <section>
-<h2>Today, Thursday, December 31</h2>
+<h2>Today, Friday, January 1</h2>
+<p class="meta">Just after midnight: one Dec 30 security item that wasn't here yet, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release turned up.</p>
+<div class="item hl"><span class="tag">Security</span><b>US officials name the encryption most at risk from the weaknesses AI labs found, including P-256 and Ed25519</b><p>Briefed Dec 30, following the Dec 2 White House, NSA and CISA statement. OpenAI and Anthropic researchers testing unreleased models found math weaknesses that could shortcut working out a private key, and officials say some don't need a quantum computer. Secure now: DSA, old Diffie-Hellman groups and pairing-based cryptography. Phase out quickly: common elliptic curves such as P-256 and Ed25519. The government says it's still confident in P-384 and P-521, and NIST's transition page now treats curves under 384 bits as deprecated. Officials didn't say P-256 or Ed25519 are broken. Why it matters: payments systems lean heavily on P-256 for TLS, tokens and signing, so expect security teams to start listing where it's used and planning moves to P-384 or post-quantum algorithms; tests around key types and certificates may change. Sources: <a href="https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/">Nextgov/FCW</a>, <a href="https://csrc.nist.gov/projects/crypto-transitions">NIST crypto transitions</a>.</p></div>
+</section>
+
+<section>
+<h2>Thursday, December 31</h2>
 <p class="meta">7 PM check: one Dec 30 release that wasn't here yet, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release or AI security issue in your tools turned up this evening.</p>
 <div class="item"><span class="tag">Models</span><b>NAVER announces HyperCLOVA X OMNI, a model that sees, hears and directs other models</b><p>Announced Dec 30 on NAVER's CLOVA blog. One model takes text, images, video and audio, can call tools, and can split a job across other AI models and combine their results. Two smaller versions, Edge and Edge Decisions, are meant to run on devices. NAVER reports strong scores on Korean web tasks and image tests, but these are its own figures, and it admits the model held to operator limits only about half the time when users kept pushing, so it suggests a separate safeguard for actions that can't be undone. No sizes, license, API or download details are given yet, and it will be offered through NAVER Cloud. Why it matters: nothing to try yet and little for your work; the safeguard warning is a useful reminder for any agent you let take real actions. Source: <a href="https://www.clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team">CLOVA tech blog</a>.</p></div>
 <p class="meta">4 PM check: one Dec 29 release that wasn't here yet, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release, AI security issue in your tools or payments news turned up this afternoon.</p>
