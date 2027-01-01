@@ -23,12 +23,14 @@ a{color:var(--accent)}ul{padding-left:20px}li{margin:6px 0}
 <header>
 <h1>Daily AI updates</h1>
 <div class="meta"><a href="videos.html">Videos to watch</a> · <a href="../">AI Pulse</a></div>
-<div class="meta">Last updated Friday, January 1, 2027 at 10:15 AM ET · Refresh plan: morning, midday and evening on weekdays</div>
+<div class="meta">Last updated Friday, January 1, 2027 at 2:15 PM ET · Refresh plan: morning, midday and evening on weekdays</div>
 </header>
 
 <style>.hl{border-left:3px solid var(--accent)}</style>
 <section>
 <h2>Today, Friday, January 1</h2>
+<p class="meta">2 PM check: one more Dec 31 open-weights release, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release or AI security issue in your tools turned up this afternoon.</p>
+<div class="item"><span class="tag">Open weights</span><b>Agnes AI publishes Agnes 3.1 Pro, a 198B model with a 1M-token context</b><p>Released Dec 31 on Hugging Face. It's a mixture-of-experts model with about 8.3B active parameters per token, plus a large lookup table that sits in system memory under vLLM. The BF16 weights are about 396 GB and the reference setup uses eight 80 GB GPUs, so it's not a home model. The company's own scores put it first on one software-engineering test but last of six on Terminal-Bench, and no independent results are out yet. The license is only listed as "See LICENSE", so read it before any company use. Why it matters: one to watch, not one to use; nothing changes for your coding tools. Source: <a href="https://letsdatascience.com/news/agnes-ai-releases-open-weight-agnes-31-pro-with-1m-context-098b95bb">Let's Data Science</a>.</p></div>
 <p class="meta">10 AM check: one Dec 31 open-weights release that wasn't here yet, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release or AI security issue in your tools turned up this morning.</p>
 <div class="item"><span class="tag">Open weights</span><b>River AI publishes River-1-Base, a 2.66-trillion-parameter base model</b><p>Posted Dec 31 on Hugging Face. It's a mixture-of-experts model with about 52.8B active parameters per token and a 1M-token context, and it's a raw base model, not a chat assistant. The River Open Model License allows commercial use and fine-tuning, but anything you share built on it must carry "River" in its name. The checkpoint is about 5 TiB, so it's for cloud clusters only; River sells fine-tuning through its own API. River says a four-person team trained it in about 60 days for roughly $6 to 7.5 million and that it beats models trained with far more compute; those are its own figures. Why it matters: nothing to run at home or use at work; a sign that very large open models are getting cheaper to train. Source: <a href="https://river.ai/river-1-base">River AI</a>.</p></div>
 <p class="meta">Just after midnight: one Dec 30 security item that wasn't here yet, below. Claude Code 2.1.358 (Dec 24) is still the newest version, and no new Copilot or VS Code release turned up.</p>
